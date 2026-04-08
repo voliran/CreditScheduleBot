@@ -1,0 +1,14 @@
+package org.example.bot;
+
+public enum BotState {
+    NONE,
+    AWAITING_AMOUNT,
+    AWAITING_TERM,
+    AWAITING_RATE,
+    AWAITING_TYPE,
+    MANAGER_LOGIN,
+    MANAGER_PASSWORD,
+    MANAGER_FILTER_MIN,
+    MANAGER_FILTER_MAX,
+    MANAGER_FILTER_TYPE
+}
